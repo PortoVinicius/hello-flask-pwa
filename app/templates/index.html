@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Hello Flask</title>
+    <link rel="manifest" href="{{ url_for('static', filename='manifest.json') }}">
+
+</head>
+<body style="font-family: sans-serif; text-align:center; margin-top:50px">
+
+    <h1>Hello Flask!</h1>
+    <p>Projeto base funcionando.</p>
+
+    <img src="{{ url_for('static', filename='icons/p-192.svg') }}" 
+         alt="Logo" 
+         width="192">
+
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+    "name": "Hello Flask PWA",
+    "short_name": "HelloPWA",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#0a6cff",
+    "icons": [
+        {
+            "src": "/static/icons/p-192.svg",
+            "type": "image/svg+xml",
+            "sizes": "192x192"
+        },
+        {
+            "src": "/static/icons/p-512.svg",
+            "type": "image/svg+xml",
+            "sizes": "512x512"
+        }
+    ]
+}
